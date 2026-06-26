@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints & data (too large for git, keep repo lightweight)
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+*.gguf
+
+# Data files (regenerate via prepare_data.py instead of committing raw data)
+data/*.jsonl
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Env files with secrets
+.env
